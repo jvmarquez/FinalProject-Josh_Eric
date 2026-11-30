@@ -5,7 +5,7 @@
 #include <cmath>
 #include <stdexcept>
 namespace {
-// Input Validation - Read and validate one finite number from the user.
+// Input Validation - Read and validate one finite number from the user. - Joshua
 double readNumber(const std::string& prompt) {
     std::cout << prompt;
     std::string line;
@@ -26,7 +26,7 @@ std::vector<double> readResistors() {
         resistors.push_back(readNumber("Resistor " + std::to_string(i + 1) + " (ohms): "));
     return resistors;
 }
-// Read and validate a menu choice from the user.
+// Read and validate a menu choice from the user. - Joshua
 }
 int readMenuChoice() {
     double choice = readNumber("Choice: ");
@@ -44,7 +44,7 @@ void currentTask(CircuitCalculator& c) {
     double r = readNumber("Resistance (ohms): ");
     std::cout << "Current = " << c.current(v, r) << " A\n";
 }
-// Read voltage and current, and display the calculated power.
+// Read voltage and current, and display the calculated power. - Joshua
 void powerTask(CircuitCalculator& c) {
     double v = readNumber("Voltage (V): ");
     double i = readNumber("Current (A): ");
@@ -54,7 +54,7 @@ void seriesTask(CircuitCalculator& c) {
     auto resistors = readResistors();
     std::cout << "Series resistance = " << c.series(resistors) << " ohms\n";
 }
-// Read resistor values and display the total parallel resistance.
+// Read resistor values and display the total parallel resistance. - Joshua
 void parallelTask(CircuitCalculator& c) {
     auto resistors = readResistors();
     std::cout << "Parallel resistance = " << c.parallel(resistors) << " ohms\n";

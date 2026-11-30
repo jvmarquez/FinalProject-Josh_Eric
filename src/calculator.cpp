@@ -6,7 +6,7 @@ double CircuitCalculator::save(double value) {
     lastResult = value;
     return lastResult;
 }
-// Result lookup - Returns the last saved result.
+// Result lookup - Returns the last saved result. - Joshua
 double CircuitCalculator::getLastResult() const { return lastResult; }
 double CircuitCalculator::resistance(double voltage, double current) {
     if (voltage < 0 || current <= 0) throw std::invalid_argument("Use voltage >= 0 and current > 0.");
@@ -16,7 +16,7 @@ double CircuitCalculator::current(double voltage, double resistance) {
     if (voltage < 0 || resistance <= 0) throw std::invalid_argument("Use voltage >= 0 and resistance > 0.");
     return save(voltage / resistance);
 }
-// Power calculation - Returns the power given voltage and current.
+// Power calculation - Returns the power given voltage and current. - Joshua
 double CircuitCalculator::power(double voltage, double current) {
     if (voltage < 0 || current < 0) throw std::invalid_argument("Use nonnegative voltage and current.");
     return save(voltage * current);
@@ -30,7 +30,7 @@ double CircuitCalculator::series(const std::vector<double>& resistors) {
     }
     return save(total);
 }
-// Parallel resistance calculation - Returns the equivalent resistance of resistors in parallel.
+// Parallel resistance calculation - Returns the equivalent resistance of resistors in parallel. - Joshua
 double CircuitCalculator::parallel(const std::vector<double>& resistors) {
     if (resistors.empty()) throw std::invalid_argument("Enter at least one resistor.");
     double reciprocalTotal = 0;

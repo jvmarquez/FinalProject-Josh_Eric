@@ -1,7 +1,7 @@
 #ifndef CALCULATOR_H
 #define CALCULATOR_H
 #include <vector>
-// Declares the circuit calculator class and its methods
+// Declares the circuit calculator class and its methods - Joshua
 class CircuitCalculator {
 private:
     double lastResult = 0;
