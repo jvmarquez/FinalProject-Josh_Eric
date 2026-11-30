@@ -1,6 +1,7 @@
 #ifndef CALCULATOR_H
 #define CALCULATOR_H
 #include <vector>
+// Declares the circuit calculator class and its methods
 class CircuitCalculator {
 private:
     double lastResult = 0;

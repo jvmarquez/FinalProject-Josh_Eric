@@ -2,6 +2,7 @@
 #include <iostream>
 #include <iomanip>
 #include <stdexcept>
+// Runs the calculator menu and calls the selected task
 int main() {
     CircuitCalculator calculator;
     std::cout << std::fixed << std::setprecision(4);
