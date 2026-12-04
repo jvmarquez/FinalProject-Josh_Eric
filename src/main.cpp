@@ -9,7 +9,8 @@ int main() {
     while (true) {
         std::cout << "\nClassical Circuit Calculator\n"
                   << "1. Resistance\n2. Current\n3. Power\n"
-                  << "4. Series resistance\n5. Parallel resistance\n0. Exit\n";
+                  << "4. Series resistance\n5. Parallel resistance\n"
+                  << "6. Oscilloscope\n0. Exit\n";
         try {
             switch (readMenuChoice()) {
                 case 1: resistanceTask(calculator); break;
@@ -17,6 +18,7 @@ int main() {
                 case 3: powerTask(calculator); break;
                 case 4: seriesTask(calculator); break;
                 case 5: parallelTask(calculator); break;
+                case 6: oscilloscopeTask(); break;
                 case 0: std::cout << "Goodbye!\n"; return 0;
             }
         } catch (const std::invalid_argument& error) {

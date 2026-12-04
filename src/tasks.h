@@ -7,5 +7,6 @@ void currentTask(CircuitCalculator& calculator);
 void powerTask(CircuitCalculator& calculator);
 void seriesTask(CircuitCalculator& calculator);
 void parallelTask(CircuitCalculator& calculator);
+void oscilloscopeTask();
 int readMenuChoice();
 #endif

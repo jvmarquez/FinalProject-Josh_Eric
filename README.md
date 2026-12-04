@@ -31,11 +31,18 @@ g++ -std=c++17 -Wall -Wextra -pedantic src/main.cpp src/tasks.cpp src/calculator
 | 3 | Power, P = V × I |
 | 4 | Series resistance |
 | 5 | Parallel resistance |
+| 6 | Oscilloscope waveform simulator |
 | 0 | Exit |
 
 Enter one number per prompt. Use volts, amperes, and ohms. For example, option 1 with 12 V and 2 A returns `6.0000 ohms`. Option 5 with two 100-ohm resistors returns `50.0000 ohms`.
 
 The calculator uses nonnegative values for basic DC circuits. Division denominators and individual resistor values must be positive. Enter 1–100 resistors for series and parallel calculations. Results display to four decimal places.
+
+### Oscilloscope
+
+Choose option 6, then select sine, square, or triangle. Enter a positive frequency in hertz and a nonnegative peak amplitude in volts, measured from zero to the positive peak. The simulator displays a one-cycle text trace, frequency, period, peak-to-peak voltage, RMS voltage, and minimum, maximum, and average voltage. The waveforms have zero DC offset, and the square wave uses a 50% duty cycle.
+
+For example, a 1,000 Hz sine wave with a 2 V peak has a 0.001 s period, 4 V peak-to-peak, and about 1.41421 V RMS.
 
 ## Project files
 
