@@ -3,5 +3,5 @@ Invalid input: Frequency must be positive.
 Invalid input: Peak amplitude must be nonnegative.
 Period = 1e-06 s
 Peak-to-peak voltage = 0 V
-|*************************************************|
+RMS voltage = 0 V
 Goodbye!
