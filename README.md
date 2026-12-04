@@ -40,7 +40,7 @@ The calculator uses nonnegative values for basic DC circuits. Division denominat
 
 ### Oscilloscope
 
-Choose option 6, then select sine, square, or triangle. Enter a positive frequency in hertz and a nonnegative peak amplitude in volts, measured from zero to the positive peak. The simulator displays a one-cycle text trace, frequency, period, peak-to-peak voltage, RMS voltage, and minimum, maximum, and average voltage. The waveforms have zero DC offset, and the square wave uses a 50% duty cycle.
+Choose option 6, then select sine, square, or triangle. Enter a positive frequency in hertz and a nonnegative peak amplitude in volts, measured from zero to the positive peak. The simulator displays frequency, period, peak-to-peak voltage, RMS voltage, and minimum, maximum, and average voltage. The waveforms have zero DC offset, and the square wave uses a 50% duty cycle.
 
 For example, a 1,000 Hz sine wave with a 2 V peak has a 0.001 s period, 4 V peak-to-peak, and about 1.41421 V RMS.
 
