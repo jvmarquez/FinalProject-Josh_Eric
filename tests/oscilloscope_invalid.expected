@@ -1,0 +1,7 @@
+Invalid input: Choose waveform 1, 2, or 3.
+Invalid input: Frequency must be positive.
+Invalid input: Peak amplitude must be nonnegative.
+Period = 1e-06 s
+Peak-to-peak voltage = 0 V
+|*************************************************|
+Goodbye!

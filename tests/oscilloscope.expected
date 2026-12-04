@@ -1,0 +1,17 @@
+Frequency = 1000 Hz
+Period = 0.001 s
+Peak-to-peak voltage = 4 V
+RMS voltage = 1.41421 V
+Minimum voltage = -2 V
+Maximum voltage = 2 V
+Average voltage = 0 V
+One cycle (vertical scale: +/- peak amplitude)
+Frequency = 200 Hz
+Period = 0.005 s
+Peak-to-peak voltage = 6 V
+RMS voltage = 3 V
+Duty cycle = 50%
+Frequency = 0.5 Hz
+Period = 2 s
+Peak-to-peak voltage = 12 V
+RMS voltage = 3.4641 V
